@@ -1,6 +1,6 @@
 cask "bee360" do
-  version "2.11.5"
-  sha256 "48a56e2d23d168dc77a119cc2105a1457293d1acc42312c5051978a7fe52e09e"
+  version "2.11.7"
+  sha256 "6b01809a71aef7d6681f515352674f5a2b7fa82ab53c55d03246f4db89581c5b"
 
   url "https://github.com/Bee360-Platform/bee360-app/releases/download/v#{version}/Bee360-app_#{version}.dmg"
   name "bee360"
