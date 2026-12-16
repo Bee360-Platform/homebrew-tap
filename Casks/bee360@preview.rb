@@ -1,6 +1,6 @@
 cask "bee360@preview" do
-  version "2.11.7"
-  sha256 "6b01809a71aef7d6681f515352674f5a2b7fa82ab53c55d03246f4db89581c5b"
+  version "2.12.0"
+  sha256 "480b08b9decd84d447f12fbc1bb04966480cac32a7725c7e1470dcaac0afed14"
 
   url "https://github.com/Bee360-Platform/bee360-app/releases/download/v#{version}/Bee360-app_#{version}.dmg"
   name "bee360 Preview"
